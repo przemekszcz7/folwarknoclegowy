@@ -1,0 +1,6 @@
+{
+  "name": "Folwark Noclegowy",
+  "description": "Górski azyl w Nowej Morawie (~700 m n.p.m.) - dwa domki Tomaszówka i Kemping na 30-arowej działce przy lesie. Cyfrowy detoks w Sudetach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
